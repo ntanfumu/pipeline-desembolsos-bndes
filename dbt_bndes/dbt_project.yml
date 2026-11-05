@@ -19,5 +19,7 @@ models:
   dbt_bndes:
     staging:
       +materialized: view
+      +schema: staging
     marts:
       +materialized: table
+      +schema: marts

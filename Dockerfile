@@ -16,4 +16,3 @@ ENV GOOGLE_APPLICATION_CREDENTIALS=/app/credentials.json
 
 # Força o container a executar estritamente o script da ingestão
 CMD ["python", "extract_bndes.py"]
-
