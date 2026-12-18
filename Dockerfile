@@ -8,7 +8,8 @@ RUN apt-get update && apt-get install -y --no-install-recommends git && rm -rf /
 COPY requirements.txt .
 RUN pip install --no-cache-dir -r requirements.txt
 
-# Copia todos os arquivos locais (incluindo extract_bndes.py e credentials.json)
+# Copia os arquivos do projeto. As credenciais NÃO são copiadas (veja .dockerignore):
+# o credentials.json é montado como volume em tempo de execução.
 COPY . .
 
 # Variável que aponta para o JSON de credenciais que você baixou da GCP
