@@ -1,0 +1,21 @@
+# Impede que credenciais e arquivos locais entrem na imagem Docker.
+# As credenciais devem ser montadas em tempo de execução (veja o README).
+.git
+.gitignore
+.env
+.env.*
+credentials.json
+credenciais-gcp.json
+*credentials*.json
+service-account*.json
+profiles.yml
+
+logs/
+docs/
+dbt_bndes/target/
+dbt_bndes/logs/
+
+**/__pycache__
+*.pyc
+.venv/
+venv/

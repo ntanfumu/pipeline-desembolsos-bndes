@@ -1,3 +1,27 @@
-credenciais-gcp.json
-credenciais-gcp.json
+# Credenciais e segredos (nunca versionar)
 .env
+.env.*
+credentials.json
+credenciais-gcp.json
+*credentials*.json
+service-account*.json
+profiles.yml
+
+# Logs
+logs/
+*.log
+
+# dbt
+target/
+dbt_packages/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Sistema operacional e editores
+.DS_Store
+.idea/
+.vscode/

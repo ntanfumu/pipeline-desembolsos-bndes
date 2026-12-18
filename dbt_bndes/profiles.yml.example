@@ -1,0 +1,15 @@
+# Modelo de profile do dbt para este projeto.
+# Copie para ~/.dbt/profiles.yml (fora do repositório) e substitua os valores entre < >.
+# O nome do profile precisa coincidir com `profile:` em dbt_project.yml.
+
+dbt_bndes_profile:
+  target: dev
+  outputs:
+    dev:
+      type: bigquery
+      method: service-account
+      project: <ID_DO_PROJETO_GCP>
+      dataset: <DATASET_PADRAO>          # usado apenas quando um modelo não define schema próprio
+      keyfile: <CAMINHO_PARA_O_JSON_DA_CONTA_DE_SERVICO>
+      location: <REGIAO_DO_BIGQUERY>     # deve ser a mesma região do dataset raw_bndes
+      threads: 1
